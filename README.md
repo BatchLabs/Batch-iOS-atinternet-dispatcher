@@ -1,4 +1,3 @@
-[![Cocoapods](https://img.shields.io/cocoapods/v/BatchATInternetDispatcher)](https://cocoapods.org/pods/BatchATInternetDispatcher)
 [![Github Action](https://github.com/BatchLabs/Batch-iOS-atinternet-dispatcher/workflows/iOS%20CI/badge.svg)](https://github.com/BatchLabs/Batch-iOS-atinternet-dispatcher/actions?query=workflow%3A%22iOS+CI%22)
 [![SonarCloud Coverage](https://sonarcloud.io/api/project_badges/measure?project=BatchLabs_Batch-iOS-atinternet-dispatcher&metric=coverage)](https://sonarcloud.io/dashboard?id=BatchLabs_Batch-iOS-atinternet-dispatcher)
 
@@ -23,6 +22,8 @@ You can find a guide explaining how to use the reported events [here](https://he
 # Installation
 
 ## CocoaPods
+
+CocoaPods trunk is read-only: 3.0.0 is the last version published there. New versions are only available through Carthage.
 
 ```
 pod 'BatchATInternetDispatcher'

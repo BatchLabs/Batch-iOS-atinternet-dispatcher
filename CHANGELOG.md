@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## Unreleased
+
+- Stopped publishing to CocoaPods trunk, which is now read-only. Use Carthage.
+
 ## 3.0.0
 
 - Bumps required Batch version to 1.19.0.
