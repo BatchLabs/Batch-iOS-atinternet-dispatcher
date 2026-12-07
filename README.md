@@ -23,7 +23,7 @@ You can find a guide explaining how to use the reported events [here](https://he
 
 ## CocoaPods
 
-CocoaPods trunk is read-only: 3.0.0 is the last version published there.
+CocoaPods trunk is read-only: 3.0.0 is the last version published there. Use the [Piano dispatcher](https://github.com/BatchLabs/Batch-iOS-piano-dispatcher), which supports SPM, instead.
 
 ```
 pod 'BatchATInternetDispatcher'
