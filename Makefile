@@ -1,7 +1,7 @@
 all: framework
 
 PROJECT=BatchATInternetDispatcher.xcodeproj
-SIMULATOR='platform=iOS Simulator,name=iPhone 11'
+SIMULATOR='platform=iOS Simulator,name=iPhone 17'
 DERIVED_DATA=$(CURDIR)/DerivedData
 SONAR_HOME=$(CURDIR)/.sonar
 SONAR_WORKDIR=$(CURDIR)/.scannerwork/
