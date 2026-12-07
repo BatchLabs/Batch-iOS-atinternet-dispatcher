@@ -3,7 +3,7 @@
 ## Unreleased
 
 - Deprecated in favor of the [Piano dispatcher](https://github.com/BatchLabs/Batch-iOS-piano-dispatcher).
-- Stopped publishing to CocoaPods trunk, which is now read-only. Use the [Piano dispatcher](https://github.com/BatchLabs/Batch-iOS-piano-dispatcher), which supports SPM, instead.
+- Stopped publishing to CocoaPods trunk, which is now read-only.
 
 ## 3.0.0
 
