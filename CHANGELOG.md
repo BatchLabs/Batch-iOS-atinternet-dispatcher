@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- Stopped publishing to CocoaPods trunk, which is now read-only. Use Carthage.
+- Stopped publishing to CocoaPods trunk, which is now read-only.
 
 ## 3.0.0
 

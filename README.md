@@ -23,7 +23,7 @@ You can find a guide explaining how to use the reported events [here](https://he
 
 ## CocoaPods
 
-CocoaPods trunk is read-only: 3.0.0 is the last version published there. New versions are only available through Carthage.
+CocoaPods trunk is read-only: 3.0.0 is the last version published there.
 
 ```
 pod 'BatchATInternetDispatcher'
